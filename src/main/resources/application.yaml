@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: smtp-to-sms
+smtp:
+  port: 2525
+  bind-address: 0.0.0.0
